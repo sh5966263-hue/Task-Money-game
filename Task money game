@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>App Kiếm Tiền</title>
+
+<style>
+body{
+font-family: Arial;
+background:#fff5d6;
+text-align:center;
+}
+
+.top{
+font-size:30px;
+margin:20px;
+}
+
+.money{
+color:green;
+font-size:28px;
+}
+
+.box{
+background:white;
+margin:15px;
+padding:15px;
+border-radius:10px;
+box-shadow:0 0 10px #ccc;
+}
+
+button{
+padding:10px 20px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:#2a7cff;
+color:white;
+}
+
+.withdraw{
+background:orange;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="top">
+Tiền: <span id="money" class="money">0</span>đ
+</div>
+
+<div class="box">
+<h2>Nhiệm vụ 1</h2>
+<button onclick="ads()">Xem quảng cáo</button>
+</div>
+
+<div class="box">
+<h2>Nhiệm vụ 2</h2>
+<button onclick="ads()">Xem quảng cáo</button>
+</div>
+
+<div class="box">
+<h2>Nhiệm vụ 3</h2>
+<button onclick="ads()">Xem quảng cáo</button>
+</div>
+
+<button class="withdraw" onclick="withdraw()">
+Rút tiền
+</button>
+
+<script>
+
+let money=0
+
+function ads(){
+alert("Đang xem quảng cáo...")
+money+=500
+document.getElementById("money").innerText=money
+}
+
+function withdraw(){
+
+let stk=prompt("Nhập số tài khoản")
+let name=prompt("Nhập tên")
+
+if(stk && name){
+alert("Yêu cầu rút tiền đã gửi!")
+}else{
+alert("Chưa nhập đủ thông tin")
+}
+
+}
+
+</script>
+
+</body>
+</html>là 
